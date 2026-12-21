@@ -1,10 +1,10 @@
-# `sili-vertical`
+# Vertical
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE) [![Showcase](https://img.shields.io/badge/showcase-GitHub%20Pages-ff3fd0.svg)](https://moissanite-labs.github.io/sili-vertical/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE) [![Showcase](https://img.shields.io/badge/showcase-GitHub%20Pages-ff3fd0.svg)](https://moissanite-labs.github.io/vertical/)
 
 ---
 
-Quantised inference on an `8 GiB` consumer GPU rarely fails on the arithmetic alone; it fails across the seams between layers — an archive reader that trusts unvalidated offsets, kernels that spill registers into local memory, a host runtime blind to page-cache faults and thermal throttling, and control logic whose stability invariants live only in prose. `sili-vertical` collapses those boundaries into a single Apache-2.0 vertical stack spanning four verified layers:
+Quantised inference on an `8 GiB` consumer GPU rarely fails on the arithmetic alone; it fails across the seams between layers — an archive reader that trusts unvalidated offsets, kernels that spill registers into local memory, a host runtime blind to page-cache faults and thermal throttling, and control logic whose stability invariants live only in prose. `Vertical` collapses those boundaries into a single Apache-2.0 vertical stack spanning four verified layers:
 
 1. **Zero-copy C11 AVX2/FMA and Ampere CUDA (`sm_86`) kernels** ([`csrc/`](./csrc/)) — fail-closed `.slqw v4` and backward-compatible `.slqw v5` memory-mapped archive I/O alongside `26` `sm_86` CUDA kernels (`17` core `.slqw v4` inference/pack kernels, `1` thermal-soak utility kernel `k_soak_fma`, and `8` universal `.slqw v5` adapter kernels `A1..A4`, every kernel compiled at `<= 48` registers with `0 B` stack/spill and `LDL=0 / STL=0` verified via `cuobjdump --dump-sass`) and matching C11 CPU reference implementations verified under ASan + UBSan (`-fno-sanitize-recover=all`).
 2. **End-to-end `.slqw v4` transformer runtime and `.slqw v5` universal packer** ([`src/sili_vertical/`](./src/sili_vertical/)) — full `Qwen4-35B-A3B` forward and greedy decode (`Slqw4NativeRuntime`, supporting `.slqw v4` and `.slqw v5` `qwen4_moe` archives), universal `.slqw v5` header/routing inspection (`Slqw5ArchiveLoader`), an `A3-MLA + LatentMoE + Mamba-2` adapter for `soketlabs/EKA-1` ([`eka1_adapter.py`](./src/sili_vertical/eka1_adapter.py)), and a self-contained PEP 723 streaming safetensors-to-`.slqw v5` GPU packer and Stage-2 verification runner ([`v5_hf_packer.py`](./src/sili_vertical/v5_hf_packer.py)).
@@ -39,7 +39,7 @@ Measured on a real `14.67 GiB` (`15,750,568,344 B`) `.slqw v4` archive (`siliqwe
 ## Repository Structure
 
 ```text
-sili-vertical/
+vertical/
 ├── LICENSE                                  # Apache-2.0
 ├── Makefile                                 # C11/CUDA sm_86 build, ASan+UBSan test-cpu, sass-audit
 ├── README.md                                # Architecture, telemetry & verification guide
