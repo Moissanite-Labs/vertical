@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>sili-vertical · Moissanite Labs</title>
+<title>Vertical · Moissanite Labs</title>
 <meta name="description" content="Lattice-quantised weights, 88 zero-spill CUDA kernels, bit-exact decode and 18/18 axiom-free Lean theorems: a 35-billion-parameter model at 79.68× on a laptop. By Moissanite Labs.">
-<link rel="canonical" href="https://moissanite-labs.github.io/sili-vertical/">
+<link rel="canonical" href="https://moissanite-labs.github.io/vertical/">
 <meta name="theme-color" content="#05040a">
 <meta name="color-scheme" content="dark">
 
 <!-- Open Graph (Facebook, LinkedIn, Slack, Discord, iMessage, WhatsApp, Telegram, Signal) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Moissanite Labs">
-<meta property="og:url" content="https://moissanite-labs.github.io/sili-vertical/">
-<meta property="og:title" content="sili-vertical · 35B parameters on an 8 GiB laptop GPU">
+<meta property="og:url" content="https://moissanite-labs.github.io/vertical/">
+<meta property="og:title" content="Vertical · 35B parameters on an 8 GiB laptop GPU">
 <meta property="og:description" content="Lattice-quantised weights, 88 zero-spill CUDA kernels, bit-exact decode and 18/18 axiom-free Lean theorems: a 35-billion-parameter model at 79.68× on a laptop. By Moissanite Labs.">
-<meta property="og:image" content="https://moissanite-labs.github.io/sili-vertical/og.jpg">
-<meta property="og:image:secure_url" content="https://moissanite-labs.github.io/sili-vertical/og.jpg">
+<meta property="og:image" content="https://moissanite-labs.github.io/vertical/og.jpg">
+<meta property="og:image:secure_url" content="https://moissanite-labs.github.io/vertical/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,9 +25,9 @@
 
 <!-- X / Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="sili-vertical · 35B parameters on an 8 GiB laptop GPU">
+<meta name="twitter:title" content="Vertical · 35B parameters on an 8 GiB laptop GPU">
 <meta name="twitter:description" content="Lattice-quantised weights, 88 zero-spill CUDA kernels, bit-exact decode and 18/18 axiom-free Lean theorems: a 35-billion-parameter model at 79.68× on a laptop. By Moissanite Labs.">
-<meta name="twitter:image" content="https://moissanite-labs.github.io/sili-vertical/og.jpg">
+<meta name="twitter:image" content="https://moissanite-labs.github.io/vertical/og.jpg">
 <meta name="twitter:image:alt" content="35 billion parameters. An 8 GiB laptop GPU. Bit-exact. Formally proven. 14.67 GiB into 8 GiB, 79.68× faster, beside the 240 roots of E8 projected onto the Coxeter plane.">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -42,7 +42,7 @@
 <header id="hero">
   <canvas id="hero-gl" aria-hidden="true"></canvas>
   <div class="hero-inner">
-    <p class="kicker">Moissanite&nbsp;Labs <span class="sep">∘</span> <code>sili-vertical</code></p>
+    <p class="kicker">Moissanite&nbsp;Labs <span class="sep">∘</span> <code>vertical</code></p>
     <h1>
       <span class="h-line">35&thinsp;billion parameters.</span>
       <span class="h-line">An 8&thinsp;GiB laptop GPU.</span>
@@ -65,7 +65,7 @@
     </div>
     <p class="hero-sub">Lattice-quantised weights. Hand-audited CUDA with zero register spill. A controller whose stability invariants are <em>theorems</em>, not comments.</p>
     <div class="cta">
-      <a class="btn" href="https://github.com/Moissanite-Labs/sili-vertical"><span>Read the proofs on GitHub</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+      <a class="btn" href="https://github.com/Moissanite-Labs/vertical"><span>Read the proofs on GitHub</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
       <a class="btn ghost" href="#abstract"><span>∂/∂y&nbsp;&nbsp;scroll</span></a>
     </div>
   </div>
@@ -123,13 +123,13 @@
       <svg class="guilloche" aria-hidden="true"></svg>
       <p class="thm-label">Theorem 7 <span>(context)</span></p>
       <p class="thm-num"><span class="ticker" data-to="128" data-dp="0">0</span><small>K</small> <i>⊂</i> 1.69<small>&thinsp;GiB</small></p>
-      <p class="thm-body">SiliQwen&nbsp;3.0 (Qwen2.5-1.5B) holds a 128K-token context in a 1,686&nbsp;MiB static arena. Zero bytes allocated dynamically over 1,000 decode steps. Position 131,072 is trapped.</p>
+      <p class="thm-body">Qwen2.5-1.5B-Instruct holds a 128K-token context in a 1,686&nbsp;MiB static arena. Zero bytes allocated dynamically over 1,000 decode steps. Position 131,072 is trapped.</p>
     </article>
     <article class="thm" data-seed="8">
       <svg class="guilloche" aria-hidden="true"></svg>
       <p class="thm-label">Theorem 8 <span>(free lunch)</span></p>
       <p class="thm-num"><span class="ticker" data-to="0" data-dp="0">0</span><small>&thinsp;bpw</small> <i>→</i> 40/40</p>
-      <p class="thm-body">SiliQwen&nbsp;3.0 takes the key bias out of the KV cache at zero bits, using the linearity of RoPE. Needle-in-a-haystack recall goes from 0/40 to 40/40.</p>
+      <p class="thm-body">Qwen2.5-1.5B-Instruct takes the key bias out of the KV cache at zero bits, using the linearity of RoPE. Needle-in-a-haystack recall goes from 0/40 to 40/40.</p>
     </article>
   </div>
 </section>
@@ -399,7 +399,7 @@
   <div class="wall mini" id="wall-sq"></div>
   <figure class="fig arena">
     <canvas id="arena" class="viz strip"></canvas>
-    <figcaption>Fig. 7 — the SiliQwen&nbsp;3.0 static arena on an 8&nbsp;GiB card. <code>B=1 @ 128K</code> fits in 1,686.44&nbsp;MiB (2,076&nbsp;MiB live), and <code>B=16 @ 32K</code> in 3,744.44&nbsp;MiB. Nothing is allocated after start-up, so fragmentation cannot happen.</figcaption>
+    <figcaption>Fig. 7 — the Qwen2.5-1.5B-Instruct static arena on an 8&nbsp;GiB card. <code>B=1 @ 128K</code> fits in 1,686.44&nbsp;MiB (2,076&nbsp;MiB live), and <code>B=16 @ 32K</code> in 3,744.44&nbsp;MiB. Nothing is allocated after start-up, so fragmentation cannot happen.</figcaption>
   </figure>
 </section>
 
@@ -412,11 +412,11 @@
   <p class="lede">Most stacks fail at the seams between layers. Here each layer's output is exactly the next one's input. Tap a term to read its source.</p>
   <div class="exact">
     <span class="z">0</span><span class="arr">→</span>
-    <a href="https://github.com/Moissanite-Labs/sili-vertical/tree/main/csrc"><b>csrc</b><small>C11 AVX2 · CUDA sm_86 · fail-closed mmap</small></a><span class="arr">→</span>
-    <a href="https://github.com/Moissanite-Labs/sili-vertical/tree/main/src/sili_vertical"><b>src</b><small>runtime · packer · operators</small></a><span class="arr">→</span>
-    <a href="https://github.com/Moissanite-Labs/sili-vertical/tree/main/lean"><b>lean</b><small>18/18 theorems · [] axioms</small></a><span class="arr">→</span>
-    <a href="https://github.com/Moissanite-Labs/sili-vertical/tree/main/bench"><b>bench</b><small>cold · warm · soaked</small></a><span class="arr">→</span>
-    <a href="https://github.com/Moissanite-Labs/sili-vertical/tree/main/runtimes/siliqwen"><b>runtimes</b><small>siliqwen · 62 kernels · 128K</small></a><span class="arr">→</span>
+    <a href="https://github.com/Moissanite-Labs/vertical/tree/main/csrc"><b>csrc</b><small>C11 AVX2 · CUDA sm_86 · fail-closed mmap</small></a><span class="arr">→</span>
+    <a href="https://github.com/Moissanite-Labs/vertical/tree/main/src/sili_vertical"><b>src</b><small>runtime · packer · operators</small></a><span class="arr">→</span>
+    <a href="https://github.com/Moissanite-Labs/vertical/tree/main/lean"><b>lean</b><small>18/18 theorems · [] axioms</small></a><span class="arr">→</span>
+    <a href="https://github.com/Moissanite-Labs/vertical/tree/main/bench"><b>bench</b><small>cold · warm · soaked</small></a><span class="arr">→</span>
+    <a href="https://github.com/Moissanite-Labs/vertical/tree/main/runtimes/siliqwen"><b>runtimes</b><small>siliqwen · 62 kernels · 128K</small></a><span class="arr">→</span>
     <span class="z">0</span>
   </div>
   <div class="models">
@@ -434,7 +434,7 @@
     <h2>We publish our misses</h2>
   </div>
   <div class="errata">
-    <p>Every result is pre-registered and we ship the verdict either way. On SiliQwen&nbsp;3.0, the throughput targets of 190 and 1,300&nbsp;tok/s were missed by <b>1.1%</b> and <b>2.8%</b>. The strict CUDA-vs-Python logit cosine targets were missed because of BF16 rounding at quantisation boundaries, and that is disclosed verbatim. All GPU numbers come from uncontrolled laptop runs, and laptop energy figures are withheld until a controlled rerun. The receipts are in <a href="https://github.com/Moissanite-Labs/sili-vertical/blob/main/runtimes/siliqwen/docs/V3_VERDICT.json"><code>V3_VERDICT.json</code></a>.</p>
+    <p>Every result is pre-registered and we ship the verdict either way. On Qwen2.5-1.5B-Instruct, the throughput targets of 190 and 1,300&nbsp;tok/s were missed by <b>1.1%</b> and <b>2.8%</b>. The strict CUDA-vs-Python logit cosine targets were missed because of BF16 rounding at quantisation boundaries, and that is disclosed verbatim. All GPU numbers come from uncontrolled laptop runs, and laptop energy figures are withheld until a controlled rerun. The receipts are in <a href="https://github.com/Moissanite-Labs/vertical/blob/main/runtimes/siliqwen/docs/V3_VERDICT.json"><code>V3_VERDICT.json</code></a>.</p>
   </div>
 </section>
 
@@ -443,7 +443,7 @@
 <footer>
   <svg id="qed" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
   <p class="qed-line">The proofs are in the repository. Literally.</p>
-  <a class="btn" href="https://github.com/Moissanite-Labs/sili-vertical"><span>github.com/Moissanite-Labs/sili-vertical</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+  <a class="btn" href="https://github.com/Moissanite-Labs/vertical"><span>github.com/Moissanite-Labs/vertical</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
   <p class="fine">Apache-2.0 · Moissanite Labs · every figure on this page is computed live in your browser, with no images, libraries or trackers <span class="tomb">∎</span></p>
 </footer>
 
